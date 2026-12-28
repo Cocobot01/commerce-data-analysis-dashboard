@@ -9,7 +9,6 @@ I cleaned a messy file of 12,500 e-commerce orders in Python, answered a set of 
 - `ecommerce_clean.csv`: the cleaned data, created by the notebook
 - `app.py`: the Streamlit dashboard
 
-[add: where the data came from, and whether it is synthetic]
 
 ## Cleaning
 
